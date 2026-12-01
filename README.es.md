@@ -1,6 +1,6 @@
 # Empresa en ChatGPT
 
-[![Empresa en ChatGPT](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Empresa en ChatGPT](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-empresa-no-chatgpt/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación + paso a paso, con capturas reales): **https://linnoff88-dev.github.io/
+Guía completa (página de presentación + paso a paso, con capturas reales): **https://linnoff88-dev.github.io/arckhe-empresa-no-chatgpt/
 
 ## Los 3 pasos
 
@@ -26,7 +26,7 @@ Opcional y con costo adicional: pega la solicitud en [Claude Code](https://claud
 
 ```text
 Quiero registrar mi empresa en ChatGPT (Central de Negocios, chatgpt.com/business-hub).
-Lee el kit en https://github.com/linnoff88-dev/empresa-no-chatgpt (los consejos y la ficha del perfil).
+Lee el kit en https://github.com/linnoff88-dev/arckhe-empresa-no-chatgpt (los consejos y la ficha del perfil).
 Datos: nombre <NOMBRE>, <ubicación física o tienda online>, sitio web <SITIO>, dirección <DIRECCIÓN>, qué hacemos <2 o 3 frases>.
 Usa mi navegador, con la sesión iniciada en la cuenta de la EMPRESA. Primero, haz la prueba del kit. Descripción de máximo 300 caracteres.
 Detente y pregúntame antes de aceptar términos, modificar el DNS, publicar el teléfono o el correo electrónico y enviar.
@@ -58,7 +58,7 @@ Yo me encargo del código del teléfono, el documento y la selfie. Al final, cap
 Requisitos previos: Python 3.10+, `dig` (paquete `dnsutils`/`bind-utils`) para comprobar el DNS. Para crear el TXT con el script: dominio en Cloudflare y un token con permiso *Zone → DNS → Edit*. Sin dependencias externas.
 
 ```bash
-git clone https://github.com/linnoff88-dev/empresa-no-chatgpt && cd empresa-no-chatgpt
+git clone https://github.com/linnoff88-dev/arckhe-empresa-no-chatgpt && cd empresa-no-chatgpt
 
 # comprobar la ficha antes del registro
 python3 kit/conferir_perfil.py kit/exemplo-ficha.json          # copia y edita el ejemplo

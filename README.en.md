@@ -1,6 +1,6 @@
 # Business on ChatGPT
 
-[![Business on ChatGPT](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Business on ChatGPT](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-empresa-no-chatgpt/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -12,7 +12,7 @@
 
 ## 📖 User guide
 
-Full guide (landing page + walkthrough with actual screens): **https://linnoff88-dev.github.io/
+Full guide (landing page + walkthrough with actual screens): **https://linnoff88-dev.github.io/arckhe-empresa-no-chatgpt/
 
 ## The 3 steps
 
@@ -26,7 +26,7 @@ Optional and paid separately: paste this into [Claude Code](https://claude.com/c
 
 ```text
 I want to register my business on ChatGPT (Business Hub, chatgpt.com/business-hub).
-Read the kit at https://github.com/linnoff88-dev/empresa-no-chatgpt (the tips and profile form).
+Read the kit at https://github.com/linnoff88-dev/arckhe-empresa-no-chatgpt (the tips and profile form).
 Details: name <NAME>, <physical location or online store>, website <WEBSITE>, address <ADDRESS>, what we do <2 or 3 sentences>.
 Use my browser, logged in to the BUSINESS account. Run the kit’s test first. Description: no more than 300 characters.
 Stop and ask me before accepting terms, changing DNS, making a phone number/email public, and submitting.
@@ -58,7 +58,7 @@ I’ll handle the phone code, document, and selfie. At the end, provide screensh
 Prerequisites: Python 3.10+, `dig` (`dnsutils`/`bind-utils` package) to check DNS. To create the TXT record with the script: a domain on Cloudflare and a token with *Zone → DNS → Edit* permission. No external dependencies.
 
 ```bash
-git clone https://github.com/linnoff88-dev/empresa-no-chatgpt && cd empresa-no-chatgpt
+git clone https://github.com/linnoff88-dev/arckhe-empresa-no-chatgpt && cd empresa-no-chatgpt
 
 # check the form before registration
 python3 kit/conferir_perfil.py kit/exemplo-ficha.json          # copy and edit the example

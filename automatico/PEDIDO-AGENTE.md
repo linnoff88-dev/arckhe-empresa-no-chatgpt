@@ -24,7 +24,7 @@ O dono só deu três "sim": cadastrar, usar a API do Cloudflare para o registro 
 
 ```text
 Quero cadastrar a minha empresa no ChatGPT (Central de Negócios, chatgpt.com/business-hub).
-Leia o kit em https://github.com/linnoff88-dev/empresa-no-chatgpt (kit/2-ficha-do-perfil.md e kit/3-dicas.md).
+Leia o kit em https://github.com/linnoff88-dev/arckhe-empresa-no-chatgpt (kit/2-ficha-do-perfil.md e kit/3-dicas.md).
 
 Dados da empresa:
 - nome: <NOME>
