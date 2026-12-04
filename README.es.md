@@ -1,6 +1,6 @@
 # Empresa en ChatGPT
 
-[![Empresa en ChatGPT](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-empresa-no-chatgpt/
+[![Empresa en ChatGPT](https://linnoff88-dev.github.io/arckhe-empresa-no-chatgpt/guia/)](https://linnoff88-dev.github.io/arckhe-empresa-no-chatgpt/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
