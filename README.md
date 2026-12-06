@@ -50,7 +50,7 @@ Código do telefone, documento e selfie são comigo. No fim, prints e o que falt
 ## A prova (22/11/2026)
 
 - **Antes:** "ARCKHÉ AITDS" → nenhuma empresa; "ARCKHÉ AI" → instituto do meio ambiente da Bahia, 6 endereços.
-- **Depois:** ARCKHÉ AITDS LTDA criada pelo agente em ~10 minutos, loja online, **https://linnoff88-dev.github.io/arckhe-empresa-no-chatgpt verificado** por DNS, categoria "Empresa de IA". Status: rascunho até a verificação de identidade do dono.
+- **Depois:** ARCKHÉ AITDS LTDA criada pelo agente em ~10 minutos, loja online, **https://linnoff88-dev.github.io/arckhe-empresa-no-chatgpt/ verificado** por DNS, categoria "Empresa de IA". Status: rascunho até a verificação de identidade do dono.
 - Fonte do recurso: [OpenAI, "Empresas no ChatGPT"](https://openai.com/pt-BR/index/introducing-businesses-chatgpt/) (beta; regras podem mudar).
 
 ---
@@ -99,4 +99,4 @@ python3 -m unittest discover -s tests
 
 Reivindique só empresa que é sua ou que você representa. Não publique telefone ou e-mail que não podem receber cliente. O kit não promete posição nas respostas do ChatGPT.
 
-Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-empresa-no-chatgpt · Licença MIT.
+Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-empresa-no-chatgpt/ · Licença MIT.
